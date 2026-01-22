@@ -1,5 +1,7 @@
 /build
 /config.h
+/dist
+/docker/dist
 tests/bin/*
 !tests/bin/test_bin.c
 !tests/bin/Makefile
